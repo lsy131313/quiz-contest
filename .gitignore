@@ -1,0 +1,23 @@
+# 패키지와 빌드 결과 (공고 4.1절 4번: zip에도 넣지 않음)
+node_modules/
+.next/
+out/
+build/
+
+# 환경 변수: 키가 들어가므로 절대 커밋하지 않음 (공고 3.2절 3번)
+.env
+.env*.local
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# 클로드 대화 기록: 저장소에 커밋하지 않음 (공고 4.1절 6번)
+session-export-*.zip
+
+# 운영체제
+.DS_Store
+Thumbs.db
