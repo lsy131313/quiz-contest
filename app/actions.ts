@@ -229,7 +229,8 @@ export async function submitAnswers(_prev: ActionState, fd: FormData): Promise<A
     p_answers: answers,
   });
   if (error) return { message: blockedMessage(error) };
-  revalidatePath(`/contests/${contestId}`);
+  // revalidatePath를 부르면 응시 화면이 서버에서 다시 그려져 「제출」 result가 사라지므로 부르지 않는다
+  // (대회 화면은 force-dynamic이라 다시 열면 새 상태가 보인다)
   const result = data as { late: boolean; score: number };
   if (result?.late) {
     return { message: "지각: 제한 시간(5분)이 지나 0점으로 처리되었습니다", done: true };
