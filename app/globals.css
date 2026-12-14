@@ -10,6 +10,36 @@ body {
   font-family: system-ui, "Malgun Gothic", sans-serif;
   color: #1f2328;
   background: #ffffff;
+  line-height: 1.5;
+}
+
+a {
+  color: #0b57d0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  border-bottom: 1px solid #d0d7de;
+}
+
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav form {
+  margin: 0;
 }
 
 .main {
@@ -28,4 +58,100 @@ body {
   border-top: 1px solid #d0d7de;
   font-size: 14px;
   color: #59636e;
+}
+
+.muted {
+  color: #59636e;
+}
+
+.card {
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="datetime-local"],
+textarea,
+select {
+  font: inherit;
+  padding: 6px 8px;
+  border: 1px solid #8c959f;
+  border-radius: 6px;
+  max-width: 100%;
+}
+
+textarea {
+  width: 100%;
+}
+
+button {
+  font: inherit;
+  padding: 6px 14px;
+  border: 1px solid #8c959f;
+  border-radius: 6px;
+  background: #f6f8fa;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.result {
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: #fff8c5;
+  border: 1px solid #d4a72c;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list > li {
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.choice {
+  display: block;
+  padding: 6px 8px;
+  margin: 4px 0;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  border-bottom: 1px solid #d0d7de;
+  padding: 6px 8px;
+  text-align: left;
 }
